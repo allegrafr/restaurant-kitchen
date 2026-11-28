@@ -1,1 +1,1600 @@
-{}
+{
+  "test-01": {
+    "max_served": 2,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2"
+        ],
+        "unserved_reasons": {}
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "tomato_pasta",
+          "substitutions": {},
+          "ingredients": {
+            "pasta": 4,
+            "tomato": 4,
+            "oil": 2
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "simmer",
+              "start": 2
+            },
+            {
+              "step_id": "plate",
+              "start": 8
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "chickpea_salad",
+          "substitutions": {},
+          "ingredients": {
+            "chickpea": 2,
+            "greens": 2,
+            "lemon": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "assemble",
+              "start": 8
+            },
+            {
+              "step_id": "plate",
+              "start": 11
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "test-02": {
+    "max_served": 2,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2"
+        ],
+        "unserved_reasons": {}
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "creamy_pasta",
+          "substitutions": {},
+          "ingredients": {
+            "pasta": 2,
+            "cream": 2,
+            "mushroom": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "cook",
+              "start": 3
+            },
+            {
+              "step_id": "plate",
+              "start": 10
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "peanut_noodles",
+          "substitutions": {},
+          "ingredients": {
+            "noodle": 4,
+            "peanut_butter": 2,
+            "soy_sauce": 2,
+            "greens": 2
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 10
+            },
+            {
+              "step_id": "cook",
+              "start": 12
+            },
+            {
+              "step_id": "plate",
+              "start": 17
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "test-03": {
+    "max_served": 3,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2",
+          "o3"
+        ],
+        "unserved_reasons": {}
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "roast_veg",
+          "substitutions": {},
+          "ingredients": {
+            "potato": 2,
+            "carrot": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "roast",
+              "start": 3
+            },
+            {
+              "step_id": "plate",
+              "start": 15
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "creamy_pasta",
+          "substitutions": {},
+          "ingredients": {
+            "pasta": 2,
+            "cream": 2,
+            "mushroom": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 15
+            },
+            {
+              "step_id": "cook",
+              "start": 18
+            },
+            {
+              "step_id": "plate",
+              "start": 25
+            }
+          ]
+        },
+        {
+          "order_id": "o3",
+          "status": "served",
+          "recipe_id": "chickpea_salad",
+          "substitutions": {},
+          "ingredients": {
+            "chickpea": 4,
+            "greens": 4,
+            "lemon": 2,
+            "oil": 2
+          },
+          "steps": [
+            {
+              "step_id": "assemble",
+              "start": 18
+            },
+            {
+              "step_id": "plate",
+              "start": 25
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "test-04": {
+    "max_served": 2,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2"
+        ],
+        "unserved_reasons": {}
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "lemon_chicken",
+          "substitutions": {},
+          "ingredients": {
+            "chicken": 4,
+            "lemon": 2,
+            "oil": 2
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "roast",
+              "start": 3
+            },
+            {
+              "step_id": "plate",
+              "start": 14
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "tofu_stir_fry",
+          "substitutions": {},
+          "ingredients": {
+            "tofu": 2,
+            "greens": 1,
+            "soy_sauce": 1,
+            "rice": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 14
+            },
+            {
+              "step_id": "fry",
+              "start": 16
+            },
+            {
+              "step_id": "plate",
+              "start": 22
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "test-05": {
+    "max_served": 3,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2",
+          "o3"
+        ],
+        "unserved_reasons": {}
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "baked_fish",
+          "substitutions": {},
+          "ingredients": {
+            "fish": 2,
+            "lemon": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "bake",
+              "start": 2
+            },
+            {
+              "step_id": "plate",
+              "start": 10
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "tomato_pasta",
+          "substitutions": {},
+          "ingredients": {
+            "pasta": 2,
+            "tomato": 2,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 10
+            },
+            {
+              "step_id": "simmer",
+              "start": 12
+            },
+            {
+              "step_id": "plate",
+              "start": 18
+            }
+          ]
+        },
+        {
+          "order_id": "o3",
+          "status": "served",
+          "recipe_id": "peanut_noodles",
+          "substitutions": {},
+          "ingredients": {
+            "noodle": 2,
+            "peanut_butter": 1,
+            "soy_sauce": 1,
+            "greens": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 18
+            },
+            {
+              "step_id": "cook",
+              "start": 20
+            },
+            {
+              "step_id": "plate",
+              "start": 25
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "test-06": {
+    "max_served": 3,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2",
+          "o3"
+        ],
+        "unserved_reasons": {}
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "tofu_stir_fry",
+          "substitutions": {},
+          "ingredients": {
+            "tofu": 4,
+            "greens": 2,
+            "soy_sauce": 2,
+            "rice": 2,
+            "oil": 2
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "fry",
+              "start": 2
+            },
+            {
+              "step_id": "plate",
+              "start": 8
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "chickpea_salad",
+          "substitutions": {},
+          "ingredients": {
+            "chickpea": 4,
+            "greens": 4,
+            "lemon": 2,
+            "oil": 2
+          },
+          "steps": [
+            {
+              "step_id": "assemble",
+              "start": 8
+            },
+            {
+              "step_id": "plate",
+              "start": 11
+            }
+          ]
+        },
+        {
+          "order_id": "o3",
+          "status": "served",
+          "recipe_id": "roast_veg",
+          "substitutions": {},
+          "ingredients": {
+            "potato": 2,
+            "carrot": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 9
+            },
+            {
+              "step_id": "roast",
+              "start": 12
+            },
+            {
+              "step_id": "plate",
+              "start": 24
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "test-07": {
+    "max_served": 2,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2"
+        ],
+        "unserved_reasons": {}
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "tomato_pasta",
+          "substitutions": {},
+          "ingredients": {
+            "pasta": 2,
+            "tomato": 2,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "simmer",
+              "start": 2
+            },
+            {
+              "step_id": "plate",
+              "start": 8
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "creamy_pasta",
+          "substitutions": {
+            "pasta": "gf_pasta"
+          },
+          "ingredients": {
+            "gf_pasta": 2,
+            "cream": 2,
+            "mushroom": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 8
+            },
+            {
+              "step_id": "cook",
+              "start": 11
+            },
+            {
+              "step_id": "plate",
+              "start": 18
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "test-08": {
+    "max_served": 1,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1"
+        ],
+        "unserved_reasons": {
+          "o2": "stock"
+        }
+      },
+      {
+        "served_ids": [
+          "o2"
+        ],
+        "unserved_reasons": {
+          "o1": "stock"
+        }
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "chickpea_salad",
+          "substitutions": {},
+          "ingredients": {
+            "chickpea": 4,
+            "greens": 4,
+            "lemon": 2,
+            "oil": 2
+          },
+          "steps": [
+            {
+              "step_id": "assemble",
+              "start": 0
+            },
+            {
+              "step_id": "plate",
+              "start": 3
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "unserved",
+          "reason": "stock"
+        }
+      ]
+    }
+  },
+  "test-09": {
+    "max_served": 0,
+    "outcomes": [
+      {
+        "served_ids": [],
+        "unserved_reasons": {
+          "o1": "stock"
+        }
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "unserved",
+          "reason": "stock"
+        }
+      ]
+    }
+  },
+  "test-10": {
+    "max_served": 2,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2"
+        ],
+        "unserved_reasons": {
+          "o3": "stock"
+        }
+      },
+      {
+        "served_ids": [
+          "o1",
+          "o3"
+        ],
+        "unserved_reasons": {
+          "o2": "stock"
+        }
+      },
+      {
+        "served_ids": [
+          "o2",
+          "o3"
+        ],
+        "unserved_reasons": {
+          "o1": "stock"
+        }
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "lemon_chicken",
+          "substitutions": {},
+          "ingredients": {
+            "chicken": 2,
+            "lemon": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "roast",
+              "start": 3
+            },
+            {
+              "step_id": "plate",
+              "start": 14
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "roast_veg",
+          "substitutions": {},
+          "ingredients": {
+            "potato": 2,
+            "carrot": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 14
+            },
+            {
+              "step_id": "roast",
+              "start": 17
+            },
+            {
+              "step_id": "plate",
+              "start": 29
+            }
+          ]
+        },
+        {
+          "order_id": "o3",
+          "status": "unserved",
+          "reason": "stock"
+        }
+      ]
+    }
+  },
+  "test-11": {
+    "max_served": 3,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2",
+          "o3"
+        ],
+        "unserved_reasons": {}
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "tofu_stir_fry",
+          "substitutions": {
+            "tofu": "chickpea"
+          },
+          "ingredients": {
+            "chickpea": 4,
+            "greens": 2,
+            "soy_sauce": 2,
+            "rice": 2,
+            "oil": 2
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "fry",
+              "start": 2
+            },
+            {
+              "step_id": "plate",
+              "start": 8
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "chickpea_salad",
+          "substitutions": {},
+          "ingredients": {
+            "chickpea": 2,
+            "greens": 2,
+            "lemon": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "assemble",
+              "start": 8
+            },
+            {
+              "step_id": "plate",
+              "start": 11
+            }
+          ]
+        },
+        {
+          "order_id": "o3",
+          "status": "served",
+          "recipe_id": "baked_fish",
+          "substitutions": {},
+          "ingredients": {
+            "fish": 2,
+            "lemon": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 11
+            },
+            {
+              "step_id": "bake",
+              "start": 13
+            },
+            {
+              "step_id": "plate",
+              "start": 21
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "test-12": {
+    "max_served": 1,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o2"
+        ],
+        "unserved_reasons": {
+          "o1": "stock"
+        }
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "peanut_noodles",
+          "substitutions": {},
+          "ingredients": {
+            "noodle": 2,
+            "peanut_butter": 1,
+            "soy_sauce": 1,
+            "greens": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "cook",
+              "start": 2
+            },
+            {
+              "step_id": "plate",
+              "start": 7
+            }
+          ]
+        },
+        {
+          "order_id": "o1",
+          "status": "unserved",
+          "reason": "stock"
+        }
+      ]
+    }
+  },
+  "test-13": {
+    "max_served": 2,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2"
+        ],
+        "unserved_reasons": {}
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "creamy_pasta",
+          "substitutions": {
+            "pasta": "gf_pasta",
+            "cream": "oat_cream"
+          },
+          "ingredients": {
+            "gf_pasta": 4,
+            "oat_cream": 4,
+            "mushroom": 2
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "cook",
+              "start": 3
+            },
+            {
+              "step_id": "plate",
+              "start": 10
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "chickpea_salad",
+          "substitutions": {},
+          "ingredients": {
+            "chickpea": 2,
+            "greens": 2,
+            "lemon": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "assemble",
+              "start": 10
+            },
+            {
+              "step_id": "plate",
+              "start": 13
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "test-14": {
+    "max_served": 1,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o2"
+        ],
+        "unserved_reasons": {
+          "o1": "dietary"
+        }
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "baked_fish",
+          "substitutions": {},
+          "ingredients": {
+            "fish": 2,
+            "lemon": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "bake",
+              "start": 2
+            },
+            {
+              "step_id": "plate",
+              "start": 10
+            }
+          ]
+        },
+        {
+          "order_id": "o1",
+          "status": "unserved",
+          "reason": "dietary"
+        }
+      ]
+    }
+  },
+  "test-15": {
+    "max_served": 1,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o2"
+        ],
+        "unserved_reasons": {
+          "o1": "dietary"
+        }
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "creamy_pasta",
+          "substitutions": {
+            "cream": "oat_cream"
+          },
+          "ingredients": {
+            "pasta": 2,
+            "oat_cream": 2,
+            "mushroom": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "cook",
+              "start": 3
+            },
+            {
+              "step_id": "plate",
+              "start": 10
+            }
+          ]
+        },
+        {
+          "order_id": "o1",
+          "status": "unserved",
+          "reason": "dietary"
+        }
+      ]
+    }
+  },
+  "test-16": {
+    "max_served": 0,
+    "outcomes": [
+      {
+        "served_ids": [],
+        "unserved_reasons": {
+          "o1": "dietary",
+          "o2": "dietary"
+        }
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "unserved",
+          "reason": "dietary"
+        },
+        {
+          "order_id": "o2",
+          "status": "unserved",
+          "reason": "dietary"
+        }
+      ]
+    }
+  },
+  "test-17": {
+    "max_served": 2,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2"
+        ],
+        "unserved_reasons": {}
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "creamy_pasta",
+          "substitutions": {},
+          "ingredients": {
+            "pasta": 2,
+            "cream": 2,
+            "mushroom": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "cook",
+              "start": 3
+            },
+            {
+              "step_id": "plate",
+              "start": 10
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "creamy_pasta",
+          "substitutions": {
+            "cream": "oat_cream"
+          },
+          "ingredients": {
+            "pasta": 2,
+            "oat_cream": 2,
+            "mushroom": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 10
+            },
+            {
+              "step_id": "cook",
+              "start": 13
+            },
+            {
+              "step_id": "plate",
+              "start": 20
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "test-18": {
+    "max_served": 3,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2",
+          "o3"
+        ],
+        "unserved_reasons": {}
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "peanut_noodles",
+          "substitutions": {
+            "noodle": "rice_noodle",
+            "soy_sauce": "tamari"
+          },
+          "ingredients": {
+            "rice_noodle": 2,
+            "peanut_butter": 1,
+            "tamari": 1,
+            "greens": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "cook",
+              "start": 2
+            },
+            {
+              "step_id": "plate",
+              "start": 7
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "chickpea_salad",
+          "substitutions": {},
+          "ingredients": {
+            "chickpea": 2,
+            "greens": 2,
+            "lemon": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "assemble",
+              "start": 7
+            },
+            {
+              "step_id": "plate",
+              "start": 10
+            }
+          ]
+        },
+        {
+          "order_id": "o3",
+          "status": "served",
+          "recipe_id": "tomato_pasta",
+          "substitutions": {
+            "pasta": "gf_pasta"
+          },
+          "ingredients": {
+            "gf_pasta": 2,
+            "tomato": 2,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 10
+            },
+            {
+              "step_id": "simmer",
+              "start": 12
+            },
+            {
+              "step_id": "plate",
+              "start": 18
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "test-19": {
+    "max_served": 2,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2"
+        ],
+        "unserved_reasons": {}
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "creamy_pasta",
+          "substitutions": {},
+          "ingredients": {
+            "pasta": 2,
+            "cream": 2,
+            "mushroom": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "cook",
+              "start": 8
+            },
+            {
+              "step_id": "plate",
+              "start": 15
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "tomato_pasta",
+          "substitutions": {},
+          "ingredients": {
+            "pasta": 2,
+            "tomato": 2,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "simmer",
+              "start": 2
+            },
+            {
+              "step_id": "plate",
+              "start": 8
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "test-20": {
+    "max_served": 1,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1"
+        ],
+        "unserved_reasons": {
+          "o2": "equipment"
+        }
+      },
+      {
+        "served_ids": [
+          "o2"
+        ],
+        "unserved_reasons": {
+          "o1": "equipment"
+        }
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "tomato_pasta",
+          "substitutions": {},
+          "ingredients": {
+            "pasta": 2,
+            "tomato": 2,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "simmer",
+              "start": 2
+            },
+            {
+              "step_id": "plate",
+              "start": 8
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "unserved",
+          "reason": "equipment"
+        }
+      ]
+    }
+  },
+  "test-21": {
+    "max_served": 1,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o3"
+        ],
+        "unserved_reasons": {
+          "o1": "equipment",
+          "o2": "equipment"
+        }
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o3",
+          "status": "served",
+          "recipe_id": "chickpea_salad",
+          "substitutions": {},
+          "ingredients": {
+            "chickpea": 2,
+            "greens": 2,
+            "lemon": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "assemble",
+              "start": 0
+            },
+            {
+              "step_id": "plate",
+              "start": 3
+            }
+          ]
+        },
+        {
+          "order_id": "o1",
+          "status": "unserved",
+          "reason": "equipment"
+        },
+        {
+          "order_id": "o2",
+          "status": "unserved",
+          "reason": "equipment"
+        }
+      ]
+    }
+  },
+  "test-22": {
+    "max_served": 1,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o2"
+        ],
+        "unserved_reasons": {
+          "o1": "deadline"
+        }
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "roast_veg",
+          "substitutions": {},
+          "ingredients": {
+            "potato": 2,
+            "carrot": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "roast",
+              "start": 3
+            },
+            {
+              "step_id": "plate",
+              "start": 15
+            }
+          ]
+        },
+        {
+          "order_id": "o1",
+          "status": "unserved",
+          "reason": "deadline"
+        }
+      ]
+    }
+  },
+  "test-23": {
+    "max_served": 2,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2"
+        ],
+        "unserved_reasons": {
+          "o3": "equipment"
+        }
+      },
+      {
+        "served_ids": [
+          "o1",
+          "o3"
+        ],
+        "unserved_reasons": {
+          "o2": "equipment"
+        }
+      },
+      {
+        "served_ids": [
+          "o2",
+          "o3"
+        ],
+        "unserved_reasons": {
+          "o1": "equipment"
+        }
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "roast_veg",
+          "substitutions": {},
+          "ingredients": {
+            "potato": 2,
+            "carrot": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "roast",
+              "start": 10
+            },
+            {
+              "step_id": "plate",
+              "start": 22
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "baked_fish",
+          "substitutions": {},
+          "ingredients": {
+            "fish": 2,
+            "lemon": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "bake",
+              "start": 2
+            },
+            {
+              "step_id": "plate",
+              "start": 10
+            }
+          ]
+        },
+        {
+          "order_id": "o3",
+          "status": "unserved",
+          "reason": "equipment"
+        }
+      ]
+    }
+  },
+  "test-24": {
+    "max_served": 3,
+    "outcomes": [
+      {
+        "served_ids": [
+          "o1",
+          "o2",
+          "o3"
+        ],
+        "unserved_reasons": {}
+      }
+    ],
+    "witness": {
+      "orders": [
+        {
+          "order_id": "o1",
+          "status": "served",
+          "recipe_id": "tomato_pasta",
+          "substitutions": {},
+          "ingredients": {
+            "pasta": 2,
+            "tomato": 2,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 0
+            },
+            {
+              "step_id": "simmer",
+              "start": 2
+            },
+            {
+              "step_id": "plate",
+              "start": 8
+            }
+          ]
+        },
+        {
+          "order_id": "o2",
+          "status": "served",
+          "recipe_id": "tofu_stir_fry",
+          "substitutions": {},
+          "ingredients": {
+            "tofu": 2,
+            "greens": 1,
+            "soy_sauce": 1,
+            "rice": 1,
+            "oil": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 2
+            },
+            {
+              "step_id": "fry",
+              "start": 4
+            },
+            {
+              "step_id": "plate",
+              "start": 10
+            }
+          ]
+        },
+        {
+          "order_id": "o3",
+          "status": "served",
+          "recipe_id": "peanut_noodles",
+          "substitutions": {},
+          "ingredients": {
+            "noodle": 2,
+            "peanut_butter": 1,
+            "soy_sauce": 1,
+            "greens": 1
+          },
+          "steps": [
+            {
+              "step_id": "prep",
+              "start": 4
+            },
+            {
+              "step_id": "cook",
+              "start": 8
+            },
+            {
+              "step_id": "plate",
+              "start": 13
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

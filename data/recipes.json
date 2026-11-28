@@ -1,1 +1,320 @@
-[]
+{
+  "ingredients": {
+    "pasta": {
+      "tags": [
+        "gluten"
+      ]
+    },
+    "gf_pasta": {
+      "tags": []
+    },
+    "tomato": {
+      "tags": []
+    },
+    "oil": {
+      "tags": []
+    },
+    "cream": {
+      "tags": [
+        "dairy"
+      ]
+    },
+    "oat_cream": {
+      "tags": []
+    },
+    "mushroom": {
+      "tags": []
+    },
+    "chickpea": {
+      "tags": []
+    },
+    "greens": {
+      "tags": []
+    },
+    "lemon": {
+      "tags": []
+    },
+    "noodle": {
+      "tags": [
+        "gluten"
+      ]
+    },
+    "rice_noodle": {
+      "tags": []
+    },
+    "peanut_butter": {
+      "tags": [
+        "peanut"
+      ]
+    },
+    "soy_sauce": {
+      "tags": [
+        "gluten",
+        "soy"
+      ]
+    },
+    "tamari": {
+      "tags": [
+        "soy"
+      ]
+    },
+    "tofu": {
+      "tags": [
+        "soy"
+      ]
+    },
+    "rice": {
+      "tags": []
+    },
+    "chicken": {
+      "tags": [
+        "meat"
+      ]
+    },
+    "fish": {
+      "tags": [
+        "fish"
+      ]
+    },
+    "potato": {
+      "tags": []
+    },
+    "carrot": {
+      "tags": []
+    }
+  },
+  "recipes": {
+    "tomato_pasta": {
+      "name": "Tomato pasta",
+      "ingredients": {
+        "pasta": 2,
+        "tomato": 2,
+        "oil": 1
+      },
+      "substitutions": {
+        "pasta": [
+          "gf_pasta"
+        ]
+      },
+      "steps": [
+        {
+          "id": "prep",
+          "minutes": 2,
+          "equipment": "prep_station"
+        },
+        {
+          "id": "simmer",
+          "minutes": 6,
+          "equipment": "burner"
+        },
+        {
+          "id": "plate",
+          "minutes": 1,
+          "equipment": "prep_station"
+        }
+      ]
+    },
+    "creamy_pasta": {
+      "name": "Creamy mushroom pasta",
+      "ingredients": {
+        "pasta": 2,
+        "cream": 2,
+        "mushroom": 1
+      },
+      "substitutions": {
+        "pasta": [
+          "gf_pasta"
+        ],
+        "cream": [
+          "oat_cream"
+        ]
+      },
+      "steps": [
+        {
+          "id": "prep",
+          "minutes": 3,
+          "equipment": "prep_station"
+        },
+        {
+          "id": "cook",
+          "minutes": 7,
+          "equipment": "burner"
+        },
+        {
+          "id": "plate",
+          "minutes": 1,
+          "equipment": "prep_station"
+        }
+      ]
+    },
+    "chickpea_salad": {
+      "name": "Chickpea salad",
+      "ingredients": {
+        "chickpea": 2,
+        "greens": 2,
+        "lemon": 1,
+        "oil": 1
+      },
+      "substitutions": {},
+      "steps": [
+        {
+          "id": "assemble",
+          "minutes": 3,
+          "equipment": "prep_station"
+        },
+        {
+          "id": "plate",
+          "minutes": 1,
+          "equipment": "prep_station"
+        }
+      ]
+    },
+    "peanut_noodles": {
+      "name": "Peanut noodles",
+      "ingredients": {
+        "noodle": 2,
+        "peanut_butter": 1,
+        "soy_sauce": 1,
+        "greens": 1
+      },
+      "substitutions": {
+        "noodle": [
+          "rice_noodle"
+        ],
+        "soy_sauce": [
+          "tamari"
+        ]
+      },
+      "steps": [
+        {
+          "id": "prep",
+          "minutes": 2,
+          "equipment": "prep_station"
+        },
+        {
+          "id": "cook",
+          "minutes": 5,
+          "equipment": "burner"
+        },
+        {
+          "id": "plate",
+          "minutes": 1,
+          "equipment": "prep_station"
+        }
+      ]
+    },
+    "tofu_stir_fry": {
+      "name": "Tofu stir-fry",
+      "ingredients": {
+        "tofu": 2,
+        "greens": 1,
+        "soy_sauce": 1,
+        "rice": 1,
+        "oil": 1
+      },
+      "substitutions": {
+        "tofu": [
+          "chickpea"
+        ],
+        "soy_sauce": [
+          "tamari"
+        ]
+      },
+      "steps": [
+        {
+          "id": "prep",
+          "minutes": 2,
+          "equipment": "prep_station"
+        },
+        {
+          "id": "fry",
+          "minutes": 6,
+          "equipment": "burner"
+        },
+        {
+          "id": "plate",
+          "minutes": 1,
+          "equipment": "prep_station"
+        }
+      ]
+    },
+    "lemon_chicken": {
+      "name": "Lemon chicken",
+      "ingredients": {
+        "chicken": 2,
+        "lemon": 1,
+        "oil": 1
+      },
+      "substitutions": {},
+      "steps": [
+        {
+          "id": "prep",
+          "minutes": 3,
+          "equipment": "prep_station"
+        },
+        {
+          "id": "roast",
+          "minutes": 11,
+          "equipment": "oven"
+        },
+        {
+          "id": "plate",
+          "minutes": 2,
+          "equipment": "prep_station"
+        }
+      ]
+    },
+    "baked_fish": {
+      "name": "Baked fish",
+      "ingredients": {
+        "fish": 2,
+        "lemon": 1,
+        "oil": 1
+      },
+      "substitutions": {},
+      "steps": [
+        {
+          "id": "prep",
+          "minutes": 2,
+          "equipment": "prep_station"
+        },
+        {
+          "id": "bake",
+          "minutes": 8,
+          "equipment": "oven"
+        },
+        {
+          "id": "plate",
+          "minutes": 1,
+          "equipment": "prep_station"
+        }
+      ]
+    },
+    "roast_veg": {
+      "name": "Roasted vegetables",
+      "ingredients": {
+        "potato": 2,
+        "carrot": 1,
+        "oil": 1
+      },
+      "substitutions": {},
+      "steps": [
+        {
+          "id": "prep",
+          "minutes": 3,
+          "equipment": "prep_station"
+        },
+        {
+          "id": "roast",
+          "minutes": 12,
+          "equipment": "oven"
+        },
+        {
+          "id": "plate",
+          "minutes": 1,
+          "equipment": "prep_station"
+        }
+      ]
+    }
+  }
+}
